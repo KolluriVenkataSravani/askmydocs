@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.local
+node_modules/
+dist/
+storage/
+.chroma/
+*.py[cod]
+*.egg-info/
+*.tsbuildinfo
